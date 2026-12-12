@@ -3,7 +3,7 @@ jobs:
   build:
     working_directory: /work
     docker:
-      - image: node:16.8.0
+      - image: node:26.15.0
     steps:
       - checkout
       - run:
